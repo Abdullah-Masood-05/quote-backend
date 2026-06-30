@@ -1,5 +1,5 @@
 {
-  "name": "feelings-quote-backend",
+  "name": "vibequotes-api",
   "version": "0.1.0",
   "private": true,
   "type": "module",

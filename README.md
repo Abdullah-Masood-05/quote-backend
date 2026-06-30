@@ -16,7 +16,8 @@ A small [Bun](https://bun.sh) + [Hono](https://hono.dev) API that turns a
 person's feelings into short, original, shareable quotes for **WhatsApp Status**
 and **Instagram Stories**. Quotes are generated with [Groq](https://groq.com).
 
-This is the backend for the `quote-generator` frontend, kept as its own repo.
+This is the backend for the [`vibequotes`](https://github.com/Abdullah-Masood-05/vibequotes)
+frontend, kept as its own repo.
 
 ## Requirements
 
