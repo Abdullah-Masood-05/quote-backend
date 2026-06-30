@@ -9,3 +9,5 @@
 # logs & os files
 *.log
 .DS_Store
+.vercel
+.env*
