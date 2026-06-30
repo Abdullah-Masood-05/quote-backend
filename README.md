@@ -1,4 +1,16 @@
-# Feelings Quote Backend
+<p align="center">
+  <img src="assets/logo.svg" alt="Feelings Quote Backend" width="116" height="116" />
+</p>
+
+<h1 align="center">Feelings Quote Backend</h1>
+
+<p align="center">Bun + Hono API that turns feelings into shareable quotes using Groq.</p>
+
+<p align="center">
+  <img alt="Bun" src="https://img.shields.io/badge/Bun-1.x-000000?logo=bun&logoColor=white" />
+  <img alt="Hono" src="https://img.shields.io/badge/Hono-4-E36002?logo=hono&logoColor=white" />
+  <img alt="Groq" src="https://img.shields.io/badge/Groq-LLM-F55036" />
+</p>
 
 A small [Bun](https://bun.sh) + [Hono](https://hono.dev) API that turns a
 person's feelings into short, original, shareable quotes for **WhatsApp Status**
